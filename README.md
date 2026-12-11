@@ -1,15 +1,35 @@
-# Mym Designsx — tienda de prendas personalizables
+<div align="center">
+
+<a href="https://eidan210.github.io/Proyecto-Automatizacion-mym/app/index.html">
+  <img src="docs/assets/banner.svg" alt="Mym Designsx" width="100%"/>
+</a>
+
+<br/>
+
+[![Demo en vivo](https://img.shields.io/badge/demo-en_vivo-BE185D?style=for-the-badge&logo=githubpages&logoColor=white)](https://eidan210.github.io/Proyecto-Automatizacion-mym/app/index.html)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-BE185D?style=for-the-badge&logo=javascript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-BE185D?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-BE185D?style=for-the-badge&logo=css&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-backend-BE185D?style=for-the-badge&logo=n8n&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-usuarios-BE185D?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Diseña tu prenda y cómprala en línea.**<br/>
+Una SPA en JavaScript puro con flujos de n8n como backend.
+
+[El problema](#el-problema) ·
+[Tecnologías](#tecnologías) ·
+[Funciones clave](#funciones-clave) ·
+[Evidencias](#evidencias) ·
+[Instalación y uso](#instalación-y-uso) ·
+[Aprendizajes](#aprendizajes)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 Tienda web donde el cliente diseña su camiseta, buzo o body de bebé con su propio texto, tipografía, color o imagen, y la compra en línea. Es una SPA en **JavaScript puro**, sin frameworks ni build. El backend son flujos de **n8n** que guardan los usuarios en **PostgreSQL**, envían el recibo por **Gmail** y registran cada pedido en **Google Sheets**.
-
-[![Demo en vivo](https://img.shields.io/badge/demo-en_vivo-8B5CF6?style=flat-square&logo=githubpages&logoColor=white)](https://eidan210.github.io/Proyecto-Automatizacion-mym/app/index.html)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-backend-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-usuarios-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Licencia MIT](https://img.shields.io/badge/licencia-MIT-green?style=flat-square)
-![Último commit](https://img.shields.io/github/last-commit/Eidan210/Proyecto-Automatizacion-mym?style=flat-square&label=último%20commit)
 
 ![Página de inicio de Mym Designsx](docs/inicio.webp)
 
@@ -127,6 +147,7 @@ app/
 - **Desplegar en GitHub Pages** con una redirección en la raíz para que la URL quede limpia.
 - **Seguridad como siguiente paso:** las contraseñas se guardan codificadas en Base64, que no es cifrado. En producción tocaría un hash con sal (bcrypt o argon2) calculado en el backend.
 
----
-
-Desarrollado por **Eidan Alexander Carreño** ([@Eidan210](https://github.com/Eidan210)) · Licencia [MIT](LICENSE).
+<div align="center">
+<br/>
+<sub>Desarrollado por <b>Eidan Alexander Carreño</b> (<a href="https://github.com/Eidan210">@Eidan210</a>) · Licencia <a href="LICENSE">MIT</a> · <a href="https://eidan210.github.io/portafolio-junior/">Ver mi portafolio</a></sub>
+</div>
