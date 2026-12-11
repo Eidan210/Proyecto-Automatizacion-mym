@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 222" width="1000" height="222" role="img" aria-labelledby="t d">
+  <title id="t">Lo que hace la tienda</title>
+  <desc id="d">Catálogo, personalizador, carrito y administración</desc>
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .card { fill: #ffffff; stroke: #d1d5db; }
+    .name { fill: #111827; font-size: 22px; font-weight: 700; }
+    .item { fill: #4b5563; font-size: 15px; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #161b22; stroke: #30363d; }
+      .name { fill: #f0f6fc; }
+      .item { fill: #9ca3af; }
+    }
+  </style>
+  <g transform="translate(4 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#be185d"/>
+    <circle cx="44" cy="62" r="22" fill="#be185d"/>
+    <g fill="#fff"><rect x="33" y="51" width="9" height="9" rx="2"/><rect x="46" y="51" width="9" height="9" rx="2"/><rect x="33" y="64" width="9" height="9" rx="2"/><rect x="46" y="64" width="9" height="9" rx="2"/></g>
+    <text class="name" x="76" y="70">Catálogo</text>
+    <g class="item">
+      <text x="24" y="120">Por categorías</text>
+      <text x="24" y="148">filtros de talla y color</text>
+      <text x="24" y="176">ficha y favoritos</text>
+    </g>
+  </g>
+  <g transform="translate(256 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#7c3aed"/>
+    <circle cx="44" cy="62" r="22" fill="#7c3aed"/>
+    <rect x="31" y="52" width="26" height="20" rx="3" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M33 70 L41 61 L47 67 L51 63 L56 69" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><circle cx="50" cy="57" r="2" fill="#fff"/>
+    <text class="name" x="76" y="70">Diseño</text>
+    <g class="item">
+      <text x="24" y="120">Texto de hasta 50</text>
+      <text x="24" y="148">6 tipografías e imagen</text>
+      <text x="24" y="176">vista previa en vivo</text>
+    </g>
+  </g>
+  <g transform="translate(508 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#d97706"/>
+    <circle cx="44" cy="62" r="22" fill="#d97706"/>
+    <path d="M30 52 H35 L39 68 H54 L57 57 H37" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><circle cx="41" cy="73" r="2.4" fill="#fff"/><circle cx="52" cy="73" r="2.4" fill="#fff"/>
+    <text class="name" x="76" y="70">Compra</text>
+    <g class="item">
+      <text x="24" y="120">Carrito con IVA del 19 %</text>
+      <text x="24" y="148">ticket y recibo por Gmail</text>
+      <text x="24" y="176">pago simulado</text>
+    </g>
+  </g>
+  <g transform="translate(760 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#2563eb"/>
+    <circle cx="44" cy="62" r="22" fill="#2563eb"/>
+    <g fill="#fff"><rect x="33" y="62" width="6" height="12" rx="1.5"/><rect x="41" y="54" width="6" height="20" rx="1.5"/><rect x="49" y="58" width="6" height="16" rx="1.5"/></g>
+    <text class="name" x="76" y="70">Admin</text>
+    <g class="item">
+      <text x="24" y="120">Estadísticas</text>
+      <text x="24" y="148">productos y pedidos</text>
+      <text x="24" y="176">y categorías</text>
+    </g>
+  </g>
+</svg>

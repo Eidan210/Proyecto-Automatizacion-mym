@@ -33,6 +33,8 @@ Tienda web donde el cliente diseña su camiseta, buzo o body de bebé con su pro
 
 ![Página de inicio de Mym Designsx](docs/inicio.webp)
 
+<img src="docs/assets/flow.svg" alt="Catálogo, personalizar, carrito, checkout y pedido" width="100%"/>
+
 ## El problema
 
 Una tienda de productos personalizados necesita que el cliente diseñe su prenda, compre en línea y reciba su recibo sin pagar la comisión de una plataforma de e-commerce de terceros ni depender de su catálogo cerrado.
@@ -51,6 +53,11 @@ Una tienda de productos personalizados necesita que el cliente diseñe su prenda
 
 ## Funciones clave
 
+<img src="docs/assets/features.svg" alt="Catálogo, personalizador, carrito y administración" width="100%"/>
+
+<details>
+<summary><b>Ver todas las funciones</b></summary>
+
 - **Catálogo** por categorías, con filtros de talla y color, ficha de producto y favoritos.
 - **Personalizador:** texto (hasta 50 caracteres), 6 tipografías, color del texto e imagen propia sobre la prenda, con vista previa en vivo.
 - **Carrito** lateral con cantidades, tallas, colores y cálculo del **IVA del 19 %**.
@@ -59,6 +66,8 @@ Una tienda de productos personalizados necesita que el cliente diseñe su prenda
 - **Perfil y seguimiento de pedidos** para el cliente.
 - **Panel de administración:** estadísticas, productos, pedidos y categorías.
 - **Modo claro/oscuro** y diseño responsive.
+
+</details>
 
 ## Evidencias
 
